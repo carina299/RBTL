@@ -270,7 +270,7 @@ of `OPENAI_API_KEY`/`GEMINI_API_KEY` is set, else `local_hash`.
 | --- | --- | --- |
 | `openai` (default if key set) | OpenAI's embeddings API | `OPENAI_API_KEY`, `OPENAI_EMBEDDING_MODEL` (default `text-embedding-3-small`) |
 | `gemini` | Google's Gemini embeddings API | `GEMINI_API_KEY`, `GEMINI_EMBEDDING_MODEL` (default `gemini-embedding-001`) |
-| `local` | A real local model (BGE/Qwen/MiniLM/...) via `sentence-transformers` — no network, no API key | `LOCAL_EMBEDDING_MODEL` (default `BAAI/bge-small-en-v1.5`); needs `pip install sentence-transformers` (not in `requirements.txt` — it pulls in torch) |
+| `local` | A real local model (BGE/Qwen/MiniLM/...) via `sentence-transformers` — no network, no API key | `LOCAL_EMBEDDING_MODEL` (default `BAAI/bge-small-en-v1.5`); needs `pip install sentence-transformers` (commented out in `requirements.txt` — it pulls in torch) |
 | `local_hash` (default if no key set) | Deterministic, dependency-free dev/test stand-in — vectors carry **no semantic meaning** | nothing to configure |
 
 > **Dimension must match `EMBEDDING_DIM`** (`models.py`, default 1536 — the

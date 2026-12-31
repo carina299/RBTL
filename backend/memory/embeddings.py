@@ -139,7 +139,7 @@ class LocalEmbeddingProvider:
         except ImportError as exc:
             raise RuntimeError(
                 "LocalEmbeddingProvider needs the 'sentence-transformers' package — "
-                "pip install sentence-transformers (see requirements-dev.txt)."
+                "pip install sentence-transformers (see requirements.txt)."
             ) from exc
         self._model = SentenceTransformer(model_name)
 
